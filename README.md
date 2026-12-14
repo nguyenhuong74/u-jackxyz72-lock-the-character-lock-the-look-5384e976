@@ -1,6 +1,6 @@
 [![make.fun bounty](https://make.fun/badge/u-jackxyz72-lock-the-character-lock-the-look-5384e976.svg)](https://make.fun/bounty/u-jackxyz72-lock-the-character-lock-the-look-5384e976)
-[![rank](https://make.fun/badge/u-jackxyz72-lock-the-character-lock-the-look-5384e976/rank/nguyenhuong74/u-jackxyz72-lock-the-character-lock-the-look-5384e976.svg)](https://make.fun/bounty/u-jackxyz72-lock-the-character-lock-the-look-5384e976)
-[![reward](https://make.fun/badge/u-jackxyz72-lock-the-character-lock-the-look-5384e976/reward/nguyenhuong74/u-jackxyz72-lock-the-character-lock-the-look-5384e976.svg)](https://make.fun/bounty/u-jackxyz72-lock-the-character-lock-the-look-5384e976)
+[![rank](https://make.fun/badge/u-jackxyz72-lock-the-character-lock-the-look-5384e976/nguyenhuong74/u-jackxyz72-lock-the-character-lock-the-look-5384e976/rank.svg)](https://make.fun/bounty/u-jackxyz72-lock-the-character-lock-the-look-5384e976/leaderboard)
+[![reward](https://make.fun/badge/u-jackxyz72-lock-the-character-lock-the-look-5384e976/nguyenhuong74/u-jackxyz72-lock-the-character-lock-the-look-5384e976/reward.svg)](https://make.fun/bounty/u-jackxyz72-lock-the-character-lock-the-look-5384e976)
 
 # Lock the Character, Lock the Look
 
